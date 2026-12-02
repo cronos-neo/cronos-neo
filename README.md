@@ -22,8 +22,17 @@ Plateforme d'administration, de sécurité et d'automatisation pour communautés
 
 <p align="center">
   <a href="https://zenithbot.app/" target="_blank">
-    <img src="assets/zenith_hero.webp" alt="Zenith Platform" width="100%" />
+    <img src="assets/zenith_hero.webp" alt="Zenith Platform" width="760" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="SvelteKit" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" />
 </p>
 
 - **Core** : Moteur événementiel Rust (`tokio`, `axum`, `twilight`)
@@ -36,19 +45,26 @@ Plateforme d'administration, de sécurité et d'automatisation pour communautés
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td align="center" valign="top">
       <a href="https://cronos.build">
-        <img src="assets/cronos_portfolio.webp" alt="cronos.build" width="100%" />
+        <img src="assets/cronos_portfolio.webp" alt="cronos.build" width="380" />
       </a>
       <br><strong><a href="https://github.com/cronos-neo/cronos.build">cronos.build — Portfolio</a></strong><br>
-      <sub>Interface Svelte 5, TypeScript strict, terminal interactif &amp; vitrine technique</sub>
+      <sub>Interface Svelte 5, TypeScript strict, terminal interactif &amp; vitrine technique</sub><br><br>
+      <img src="https://img.shields.io/badge/Svelte%205-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="Svelte 5" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
     </td>
-    <td width="50%" align="center" valign="top">
+    <td align="center" valign="top">
       <a href="https://github.com/cronos-neo/undertale-fr">
-        <img src="assets/undertale_patcher.webp" alt="Undertale FR Patcher" width="100%" />
+        <img src="assets/undertale_patcher.webp" alt="Undertale FR Patcher" width="380" />
       </a>
       <br><strong><a href="https://github.com/cronos-neo/undertale-fr">Undertale FR — Trilogie</a></strong><br>
-      <sub>Patcheur Rust (AppImage / EXE, <code>xdelta3</code>), Portail Tailwind v4 &amp; Studio SQLite</sub>
+      <sub>Patcheur Rust (AppImage / EXE, <code>xdelta3</code>), Portail Tailwind v4 &amp; Studio SQLite</sub><br><br>
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+      <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="SvelteKit" />
+      <img src="https://img.shields.io/badge/Tailwind%20v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
     </td>
   </tr>
 </table>
@@ -59,16 +75,24 @@ Plateforme d'administration, de sécurité et d'automatisation pour communautés
 
 | Dépôt | Description | Stack |
 | :--- | :--- | :--- |
-| **[undertale-fr](https://github.com/cronos-neo/undertale-fr)** | Monorepo unifié : Patcheur Rust, vitrine SvelteKit SSG, Studio collaboratif & catalogue `xdelta3` | Rust, SvelteKit 5, Tailwind v4, SQLite |
-| **[cronos.build](https://github.com/cronos-neo/cronos.build)** | Code source du portfolio personnel & terminal interactif | Svelte 5, TypeScript, Vite |
+| **[undertale-fr](https://github.com/cronos-neo/undertale-fr)** | Monorepo unifié : Patcheur Rust, vitrine SvelteKit SSG, Studio collaboratif & catalogue `xdelta3` | <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" /> <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="SvelteKit" /> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" /> |
+| **[cronos.build](https://github.com/cronos-neo/cronos.build)** | Code source du portfolio personnel & terminal interactif | <img src="https://img.shields.io/badge/Svelte%205-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="Svelte 5" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" /> |
 
 ---
 
 ### Technologies
 
-- **Systèmes & Backend** : Rust, TypeScript, Node.js, Python, Bash
-- **Frontend** : Svelte 5, SvelteKit, Tailwind CSS, HTML5 / CSS3
-- **Stockage** : PostgreSQL, Redis, SQLite
+<p align="left">
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="Svelte" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+</p>
 
 <div align="center">
   <sub><a href="https://cronos.build">cronos.build</a> · <a href="https://undertale-fr.cronos.build">undertale-fr.cronos.build</a> · <a href="https://zenithbot.app">zenithbot.app</a></sub>
